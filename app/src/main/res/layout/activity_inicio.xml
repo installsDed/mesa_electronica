@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".inicio">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="293dp"
+        android:layout_height="146dp"
+        android:drawableRight="@drawable/logo"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.267"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.085" />
+
+    <TableLayout
+        android:layout_width="322dp"
+        android:layout_height="368dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.805"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        app:layout_constraintVertical_bias="0.668">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/uno"
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="1"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/dos"
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="2"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/tres"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="3"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/cuatro"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="4"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/cinco"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="5"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/seis"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="6"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/siete"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="7"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/ocho"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="8"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/nueve"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="9"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/cero"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="0"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/ok"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="OK"
+                android:textSize="45dp"
+                app:cornerRadius="1dp" />
+
+            <Button
+                android:id="@+id/del"
+                android:layout_height="90dp"
+                android:backgroundTint="#9b9b9b"
+                android:fontFamily="sans-serif-black"
+                android:text="DEL"
+                android:textSize="43dp"
+                app:cornerRadius="1dp" />
+
+        </TableRow>
+    </TableLayout>
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="250dp"
+        android:layout_height="59dp"
+        android:ems="10"
+        android:inputType="textPassword"
+        android:textSize="25dp"
+        android:drawableLeft="@drawable/lock"
+        android:backgroundTint="@color/black"
+        android:hint="Contraseña"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.748"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.272" />
+</androidx.constraintlayout.widget.ConstraintLayout>
